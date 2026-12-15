@@ -1,2 +1,2 @@
 # Sales-Analysis
-Microsoft PBI Project
+This is a business intelligence analysis project with the purpose of showcasing skills in Microsoft Power BI, including Microsoft Power Query and Data Analysis Expressions (DAX), focused on analyzing the sales records within a customer relationship management (CRM) system of a computer hardware retail company. The public dataset, CRM Sales Opportunities, hosted on Maven Analytics, was sourced from data.world. The .pbix file and the report PDF are attached for your reference.
